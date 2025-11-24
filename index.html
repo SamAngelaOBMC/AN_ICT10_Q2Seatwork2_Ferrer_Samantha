@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Marcellus&family=Stack+Sans+Headline:wght@200..700&display=swap" rel="stylesheet">
+    <title>GWA Calculator</title>
+    <style>
+         .ib {
+          display: inline-block;
+        }
+         body {
+          font-family: "Stack Sans Headline", sans-serif;
+          font-size: 13px;                
+          text-align: center;
+          background: url(GradeCalculatorBG.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+        }
+         h2 {
+          margin-bottom: 20px;
+        }
+         .main {
+          width: 35%;                  
+          border-radius: 18px;          
+          padding: 50px 25px 90px;      
+          margin: 6% auto;              
+          border: 2px solid #1b1c42;
+          background-color: rgba(173, 216, 230, 0.58);
+         }
+         .inputScore {
+          width: 100px;                    
+          display: inline-block;
+          margin-bottom: 8px;          
+         }
+         p {
+          width: 70px;  
+          padding: 4px;                  
+          border-radius: 6px;                
+          border: 1px solid #1b1c42;
+          background-color: #1b1c42;
+          color: #fff;
+         }
+         .calculate-btn {
+          width: 100%;
+          padding: 6px;          
+          border-radius: 6px;            
+          font-size: medium;            
+          background-color: #1b1c42;
+          color: white;
+         }
+         .calculate-btn:hover {
+          background-color: #82b3cf;
+          color: #1b1c42;
+         }
+         .outputName {
+          background-color: #1b1c42;
+          color: white;
+          padding: 15px;
+          margin-top: 20px;
+          border-radius: 10px;
+          font-size: 15px;
+          width: 80%;
+          margin-left: auto;
+          margin-right: auto;
+          font-weight: bold;
+         }
+         .OutputGWA {
+          background-color: #faee91;
+          color: #1b1c42;
+          padding: 15px;
+          margin-top: 12px;
+          border-radius: 10px;
+          font-size: 15px;
+          width: 80%;
+          margin-left: auto;
+          margin-right: auto;
+          font-weight: bold;
+         }
+         .OutputSci, .OutputMath, .OutputEng, .OutputFil, .OutputICT, .OutputPE {
+          border: 2px solid #1b1c42;
+          padding: 10px;
+          width: 70%;
+          margin: 8px auto;
+          border-radius: 8px;
+          font-size: 14px;
+          color: #1b1c42;
+          font-weight: 600;
+          background-color: transparent;
+         }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div>
+            <h2>Student Grade Calculator</h2>
+            <div>
+                <p class="ib">First Name</p>
+                <input type="textbox" class="ib" id="Firstname" style="width: 280px;"></input>
+            </div>
+            <div>
+                <p class="ib">Last Name</p>
+                <input type="textbox" class="ib" id="Lastname" style="width: 280px;"></input>
+            </div>
+        </div>
+        <div>
+            <h5>Enter your grades:</h5>
+            <div>
+                <div class="ib">
+                    <div>
+                        <p class="ib">Science</p>
+                        <input type="number" class="inputScore" id="Sci"></input>
+                </div>
+             <div>
+                <p class="ib">English</p>
+                <input type="number" class="inputScore" id="Eng"></input>
+              </div>
+              <div>  
+                <p class="ib">ICT</p>
+                <input type="number" class="inputScore" id="ICT"></input>
+              </div>
+              </div>
+              <div class="ib">
+              <div>
+                <p class="ib">Math</p>
+                <input type="number" class="inputScore" id="Math"></input>
+              </div>
+              <div>
+                <p class="ib">Filipino</p>
+                <input type="number" class="inputScore" id="Fil"></input>
+              </div>
+              <div>
+                <p class="ib">PE</p>
+                <input type="number" class="inputScore" id="PE"></input>
+              </div>
+             </div>
+            </div>
+        </div>
+        <div>
+            <button type="button" class="calculate-btn" py-click="Operate" id="Operate"><b>CALCULATE</b></button>
+        </div>
+        <div>
+            <div class="outputName" id="OutputName"><span>Name:</span></div>
+            <div class="OutputSci" id="OutputSci"><span>Science:</span></div>
+            <div class="OutputMath" id="OutputMath"><span>Math:</span></div>
+            <div class="OutputEng" id="OutputEng"><span>English:</span></div>
+            <div class="OutputFil" id="OutputFil"><span>Filipino:</span></div>
+            <div class="OutputICT" id="OutputICT"><span>ICT:</span></div>
+            <div class="OutputPE" id="OutputPE"><span>PE:</span></div>
+            <div class="OutputGWA" id="OutputGWA"><span>GWA:</span></div>
+        </div>
+    </div>
+   
+<script type="py" src="main.py"></script>
+</body>
+</html>
